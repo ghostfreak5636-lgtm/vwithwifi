@@ -1,10 +1,10 @@
 {
   "uploads": {
-    "2026-12-06": 2
+    "2026-12-06": 4
   },
   "streamer_last": {
     "burn": 1794965500.4454012,
-    "officermesser": 1794965623.4862998,
+    "officermesser": 1796608162.137125,
     "stableronaldo": 1795298072.3450003,
     "summit1g": 1795007104.5351553,
     "lacy": 1795370433.839319,
@@ -41,8 +41,9 @@
     "quarterjade": 1796363495.9840755,
     "extraemily": 1796423288.0556126,
     "lydiaviolet": 1796423354.7680945,
-    "missmikkaa": 1796506604.003215
+    "missmikkaa": 1796506604.003215,
+    "vargskelethor": 1796608246.4471984
   },
-  "last_publish_ts": 1796602852.9680283,
-  "last_upload_ts": 1796586722.9279308
+  "last_publish_ts": 1796631652.9680283,
+  "last_upload_ts": 1796608246.447197
 }
