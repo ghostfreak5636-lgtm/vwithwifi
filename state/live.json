@@ -1,6 +1,6 @@
 {
   "uploads": {
-    "2026-12-22": 4
+    "2026-12-23": 1
   },
   "streamer_last": {
     "burn": 1794965500.4454012,
@@ -24,7 +24,7 @@
     "rdcgaming": 1795585083.9898465,
     "zackrawrr": 1795995575.5842397,
     "shroud": 1796856010.6695247,
-    "yourragegaming": 1797757148.2842402,
+    "yourragegaming": 1798015665.0301378,
     "theburntpeanut": 1795684518.2760448,
     "joe_bartolozzi": 1796769379.9548898,
     "pokelawls": 1795746276.7891402,
@@ -63,6 +63,6 @@
     "silvervale": 1797975436.6345873,
     "jennysilverhand": 1797991111.8603654
   },
-  "last_publish_ts": 1798020433.9706504,
-  "last_upload_ts": 1797991111.8603635
+  "last_publish_ts": 1798034833.9706504,
+  "last_upload_ts": 1798015665.0301363
 }
